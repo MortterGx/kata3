@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "name": "Ana",
+      "city": "Las Palmas"
+    },
+    {
+      "name": "Luis",
+      "city": "Valencia"
+    }
+  ],
+  "metadata": {
+    "accepted": 2,
+    "discarded": 1
+  }
+}
